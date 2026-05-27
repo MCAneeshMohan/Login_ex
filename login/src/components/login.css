@@ -1,0 +1,40 @@
+.login{
+    margin: auto;
+    display: grid;
+    grid-template-columns: 5cm;
+    grid-gap: 50px;
+}
+.one{
+    grid-column: 1;
+}
+.two{
+    grid-column: 2;
+    grid-template-columns: 5cm;
+}
+.out{
+    border: 3px solid white;
+    padding: 50px;
+    margin: auto;
+    border-radius: 25px;
+}
+.login input{
+    padding-right: 100px;
+    margin-right: 100px;
+}
+.login label{
+    padding-left: 100px;
+}
+.out h1{
+    padding: 10px;
+    margin-bottom: 2cm;
+}
+.out button{
+    margin-top: 50px;
+    height: 2cm;
+    width: 70%;
+    color: black;
+    background-color: aquamarine;
+}
+.out button:hover{
+    background-color: aqua;
+}
